@@ -26,7 +26,8 @@ export default function AddSubscribeLayout({ children }: { children: React.React
           />
         ) : null}
         <ColorSchemeScript />
-        <link rel="shortcut icon" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" sizes="32x32" />
+        <link rel="icon" href="/sms-messenger-pulse-dispatch.svg" type="image/svg+xml" />
         <meta
           name="viewport"
           content="minimum-scale=1, initial-scale=1, width=device-width, user-scalable=no"
